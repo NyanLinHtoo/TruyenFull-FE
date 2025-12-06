@@ -1,0 +1,39 @@
+/* glyphicons.css */
+@font-face {
+  font-family: 'Glyphicons Halflings';
+  src: url('https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/fonts/glyphicons-halflings-regular.woff2') format('woff2'),
+       url('https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/fonts/glyphicons-halflings-regular.woff') format('woff'),
+       url('https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/fonts/glyphicons-halflings-regular.ttf') format('truetype');
+}
+
+.glyphicon {
+  position: relative;
+  top: 1px;
+  display: inline-block;
+  font-family: 'Glyphicons Halflings';
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.glyphicon-search::before {
+  content: "\e003";
+}
+.glyphicon-user::before {
+  content: "\e008";
+}
+.glyphicon-book::before { content: "\e043"; }
+.glyphicon-pencil::before { content: "\270f"; }
+.glyphicon-edit::before { content: "\e065"; }
+.glyphicon-certificate::before { content: "\e124"; }
+.glyphicon-list::before { content: "\e056"; }
+.glyphicon-cog::before { content: "\e019"; }
+.glyphicon-chevron-right::before { content: "\e080"; }
+.glyphicon-list-alt::before { content: "\e032"; }
+.glyphicon-chevron-left::before { content: "\e079"; }
+.glyphicon-fire::before { content: "\e104"; }
+.glyphicon-home::before { content: "\e021"; }
+
+/* Add more here based on what you need */
